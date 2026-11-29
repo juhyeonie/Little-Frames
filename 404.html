@@ -45,7 +45,10 @@
     transition: transform .2s;
   }
   a.home:hover { transform: translateY(-2px) rotate(-1deg); }
-  a.home:focus-visible { outline: 2px dashed #a0555e; outline-offset: 3px; }
+  a.home:focus-visible, a.download:focus-visible { outline: 2px dashed #a0555e; outline-offset: 3px; }
+  .links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 18px; }
+  a.download { font-weight: 700; color: #8a5a5f; text-decoration: underline dashed; text-underline-offset: 4px; }
+  a.download:hover { color: #6a3c42; }
   @media (prefers-reduced-motion: reduce) { a.home { transition: none; } }
 </style>
 </head>
@@ -58,7 +61,11 @@
   </div>
   <h1>this frame is empty</h1>
   <p>The page you were looking for isn't here. It may have moved, or the link has a small typo.</p>
-  <a class="home" href="/Little-Frames/">Back to Little Frames</a>
+  <div class="links">
+    <a class="home" href="/Little-Frames/">Back to Little Frames</a>
+    <!-- Broken download links are the likeliest way here, so offer the download itself too. -->
+    <a class="download" href="https://github.com/juhyeonie/Little-Frames/releases/latest">or download the app</a>
+  </div>
 </main>
 </body>
 </html>
