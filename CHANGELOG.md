@@ -2,6 +2,23 @@
 
 All notable changes to Little Frames. Downloads are on the [Releases](https://github.com/juhyeonie/Little-Frames/releases) page.
 
+## 1.1.0 (2026-12-04)
+
+### Added
+- **Adjust photo.** Zoom into a photo and drag it to choose exactly what shows in the frame. Open it from a
+  Polaroid's right-click menu, or Settings → Widget → Photo.
+  - Drag to reposition, scroll or use the slider to zoom (up to 5×), and preview it live on your desktop.
+  - **Fill** covers the frame; **Fit** shows the whole photo with paper around it. **Reset** puts it back.
+  - **Apply** saves it; **Cancel** (or Esc) leaves the photo as it was.
+  - Each photo remembers its own framing, in every Polaroid and every frame style, whenever it comes round
+    again, and after restarting or shutting down.
+  - Your original image files are never changed.
+- The photo thumbnails in Settings → Photos show each photo's framing.
+
+### Changed
+- While a photo is being adjusted, its Polaroid holds that photo instead of changing on the timer or on a
+  click. Afterwards it waits a full rotation interval before changing.
+
 ## 1.0.1 (2026-09-29)
 
 ### Fixed
