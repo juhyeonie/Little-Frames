@@ -41,6 +41,7 @@ Already on an earlier version? Install 1.1.0 over it; your photos, frames and se
 - Zoom and reposition each photo inside its frame (Fill or Fit)
 - Paper colours, tilt, shadows, washi tape and stickers, a handwritten clock, and little messages
 - Remembers every position, size and style, and can start with Windows
+- Works across multiple monitors; if one is unplugged, its Polaroids move back into view
 
 Your photos never leave your PC.
 
