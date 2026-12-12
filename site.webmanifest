@@ -17,5 +17,14 @@
   "theme_color": "#f5efe6",
   "icons": [
     { "src": "icon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ],
+  "screenshots": [
+    {
+      "src": "og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Little Frames: your favourite photos as tilted pastel Polaroids on the desktop"
+    }
   ]
 }
