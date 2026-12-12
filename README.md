@@ -18,6 +18,12 @@ Get the latest version from **[Releases](https://github.com/juhyeonie/Little-Fra
 Windows 10 and 11 (64-bit). The app isn't code-signed yet, so the first time you run it Windows SmartScreen may say it
 "protected your PC". Choose **More info → Run anyway**.
 
+To check a download is genuine, compare its SHA-256 with the one listed next to the file on the release page:
+
+```powershell
+Get-FileHash "$env:USERPROFILE\Downloads\Little.Frames.Setup.1.1.0.exe" -Algorithm SHA256
+```
+
 ## What's new in 1.1.0
 
 - **Adjust photo:** zoom into a photo and drag it to choose exactly what shows in the frame, with Fill and Fit
