@@ -45,6 +45,12 @@ Already on an earlier version? Install 1.1.0 over it; your photos, frames and se
 
 Your photos never leave your PC.
 
+## Your settings
+
+Everything Little Frames remembers (your photo list, each Polaroid's position and style, and how each photo is framed)
+lives in one file: `%APPDATA%\Little Frames\little-frames.json`. To back up your layout, quit Little Frames from the
+tray and copy that file somewhere safe; copy it back the same way to restore it. Your photos themselves stay where they are.
+
 ## Uninstalling
 
 Open **Settings → Apps → Installed apps**, find **Little Frames**, and choose **Uninstall**. (For the portable
