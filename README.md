@@ -37,7 +37,7 @@ Already on an earlier version? Install 1.1.0 over it; your photos, frames and se
 
 - Multiple Polaroid widgets that float on your desktop: drag them anywhere, resize from the corner
 - Your own photos: drag & drop, pick individual photos, or choose a folder
-- A new random photo every hour, or click a Polaroid to change it right away
+- A new random photo every hour (or every 15 minutes up to once a day), or click a Polaroid to change it right away
 - Zoom and reposition each photo inside its frame (Fill or Fit)
 - Paper colours, tilt, shadows, washi tape and stickers, a handwritten clock, and little messages
 - Remembers every position, size and style, and can start with Windows
