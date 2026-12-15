@@ -55,7 +55,8 @@ tray and copy that file somewhere safe; copy it back the same way to restore it.
 ## Help and feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/juhyeonie/Little-Frames/issues). It helps to mention your
-Windows version and the Little Frames version (shown in Settings).
+Windows version and the Little Frames version (listed under Settings → Apps → Installed apps in Windows,
+or in the name of the file you downloaded).
 
 ## Uninstalling
 
