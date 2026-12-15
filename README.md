@@ -40,6 +40,7 @@ Already on an earlier version? Install 1.1.0 over it; your photos, frames and se
 - A new random photo every hour (or every 15 minutes up to once a day), or click a Polaroid to change it right away
 - Zoom and reposition each photo inside its frame (Fill or Fit)
 - Paper colours, tilt, shadows, washi tape and stickers, a handwritten clock, and little messages
+- Sits on the desktop behind your apps, or stays always on top
 - Remembers every position, size and style, and can start with Windows
 - Works across multiple monitors; if one is unplugged, its Polaroids move back into view
 
