@@ -51,6 +51,11 @@ Everything Little Frames remembers (your photo list, each Polaroid's position an
 lives in one file: `%APPDATA%\Little Frames\little-frames.json`. To back up your layout, quit Little Frames from the
 tray and copy that file somewhere safe; copy it back the same way to restore it. Your photos themselves stay where they are.
 
+## Help and feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/juhyeonie/Little-Frames/issues). It helps to mention your
+Windows version and the Little Frames version (shown in Settings).
+
 ## Uninstalling
 
 Open **Settings → Apps → Installed apps**, find **Little Frames**, and choose **Uninstall**. (For the portable
