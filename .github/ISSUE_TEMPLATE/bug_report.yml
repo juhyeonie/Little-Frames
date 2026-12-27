@@ -1,0 +1,32 @@
+name: Something isn't working
+description: Tell me about a problem with Little Frames or its website.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help, but issues are public, so leave out any photos you'd rather keep private.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Little Frames version
+      description: In Windows, see Settings → Apps → Installed apps, or the name of the file you downloaded.
+      placeholder: e.g. 1.1.0
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Not sure
+  - type: input
+    id: screens
+    attributes:
+      label: Monitors and scaling
+      description: If it's about where a Polaroid sits or how big it is.
+      placeholder: e.g. two monitors, 100% and 150%

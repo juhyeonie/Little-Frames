@@ -1,0 +1,12 @@
+name: I have an idea
+description: Suggest something you'd like Little Frames to do.
+title: "[Idea] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What would it do, and when would you use it?
+    validations:
+      required: true
