@@ -74,7 +74,7 @@
   "author": { "@type": "Person", "name": "Justine Pelgone" }
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-CnJ6MUc9.js"></script>
+  <script type="module" crossorigin src="./assets/index-cma7Ry37.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BSGt4sPf.css">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -194,6 +194,14 @@
     },
     {
       "@type": "Question",
+      "name": "Can I move my Polaroids to a new PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Quit Little Frames from its tray icon on both PCs, then copy little-frames.json from the %APPDATA%\\Little Frames folder on the old one to the same folder on the new one. That file remembers where your photos are but doesn’t contain them, so keep them in the same place on the new PC or add them again."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "I found a bug or have an idea.",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -205,7 +213,7 @@
       "name": "Can I get rid of it later?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Of course — uninstall it from Settings → Apps like any other app."
+        "text": "Of course — uninstall it from Settings → Apps like any other app. Your frames and settings are kept in case you come back; to remove those too, delete the %APPDATA%\\Little Frames folder. Your photos are never touched."
       }
     }
   ]
@@ -263,10 +271,12 @@
       <dd>Yes. Right-click the Little Frames icon in the system tray and choose “Change all photos”.</dd>
       <dt><strong>How do I update to a new version?</strong></dt>
       <dd>Download the latest installer and run it over your current copy. Your photos, frames and settings are all kept. The changelog on GitHub lists what each version changed.</dd>
+      <dt><strong>Can I move my Polaroids to a new PC?</strong></dt>
+      <dd>Yes. Quit Little Frames from its tray icon on both PCs, then copy little-frames.json from the %APPDATA%\Little Frames folder on the old one to the same folder on the new one. That file remembers where your photos are but doesn’t contain them, so keep them in the same place on the new PC or add them again.</dd>
       <dt><strong>I found a bug or have an idea.</strong></dt>
       <dd>Thank you! Please open an issue on GitHub at github.com/juhyeonie/Little-Frames/issues.</dd>
       <dt><strong>Can I get rid of it later?</strong></dt>
-      <dd>Of course — uninstall it from Settings → Apps like any other app.</dd>
+      <dd>Of course — uninstall it from Settings → Apps like any other app. Your frames and settings are kept in case you come back; to remove those too, delete the %APPDATA%\Little Frames folder. Your photos are never touched.</dd>
     </dl>
     <p>Designed and developed by Justine Pelgone.</p>
   </main>
